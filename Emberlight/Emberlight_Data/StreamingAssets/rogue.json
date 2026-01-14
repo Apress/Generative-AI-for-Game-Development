@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Rogue",
+      "text": "Well, well... someone brave or foolish. Which are you?",
+      "useAI": false,
+      "choices": [
+        { "text": "I’m looking for information.", "nextNodeId": "infoSeek" },
+        { "text": "I’m not here to play games.", "nextNodeId": "generateMocking" }
+      ]
+    },
+
+    {
+      "id": "infoSeek",
+      "speaker": "Rogue",
+      "text": "Information? That depends on the currency. Gold? Secrets? Flattery?",
+      "useAI": false,
+      "choices": [
+        { "text": "I can pay in gold.", "nextNodeId": "generateGreedy" },
+        { "text": "I have secrets you'd kill to know.", "nextNodeId": "generateIntrigued" }
+      ]
+    },
+
+    {
+      "id": "generateMocking",
+      "speaker": "Rogue",
+      "text": "The player is acting serious and impatient. Respond with dry sarcasm and misdirection.",
+      "useAI": true,
+      "choices": [
+        { "text": "I’ll take that as a yes.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateGreedy",
+      "speaker": "Rogue",
+      "text": "The player offers gold. Respond greedily but add a cryptic condition.",
+      "useAI": true,
+      "choices": [
+        { "text": "Fine. What’s the price?", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateIntrigued",
+      "speaker": "Rogue",
+      "text": "The player hints at dangerous secrets. Respond intrigued but suspicious.",
+      "useAI": true,
+      "choices": [
+        { "text": "Let’s talk in private.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "end",
+      "speaker": "Rogue",
+      "text": "Time's up. You want more? Come back when you're interesting.",
+      "useAI": false,
+      "choices": []
+    }
+  ]
+}

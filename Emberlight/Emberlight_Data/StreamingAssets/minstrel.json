@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Minstrel",
+      "text": "You seem weary. Would a song or a story lift your spirit?",
+      "useAI": false,
+      "choices": [
+        { "text": "Tell me something beautiful.", "nextNodeId": "generatePoetic" },
+        { "text": "I don’t want to talk.", "nextNodeId": "generateCompassion" }
+      ]
+    },
+
+    {
+      "id": "generatePoetic",
+      "speaker": "Minstrel",
+      "text": "The player is seeking comfort or inspiration. Respond with a poetic tale or verse.",
+      "useAI": true,
+      "choices": [
+        { "text": "That was lovely. Thank you.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateCompassion",
+      "speaker": "Minstrel",
+      "text": "The player is emotionally closed off. Respond with kindness and soft encouragement.",
+      "useAI": true,
+      "choices": [
+        { "text": "Maybe you’re right… I just need space.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "end",
+      "speaker": "Minstrel",
+      "text": "Even silence has its own melody. Travel safe, kind soul.",
+      "useAI": false,
+      "choices": []
+    }
+  ]
+}

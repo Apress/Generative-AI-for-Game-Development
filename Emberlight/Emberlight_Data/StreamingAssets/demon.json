@@ -1,0 +1,232 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Lilith",
+      "text": "Oh… a mortal wandering into my domain. How intriguing.",
+      "useAI": false,
+      "choices": [
+        { "text": "Who are you?", "nextNodeId": "who" },
+        { "text": "I'm not scared of you.", "nextNodeId": "brave" },
+        { "text": "I'll leave...", "nextNodeId": "leave" }
+      ]
+    },
+
+    {
+      "id": "who",
+      "speaker": "Lilith",
+      "text": "She asks who she is.",
+      "useAI": true,
+      "choices": [
+        { "text": "What are you exactly?", "nextNodeId": "what" },
+        { "text": "Why approach me?", "nextNodeId": "why" }
+      ]
+    },
+
+    {
+      "id": "what",
+      "speaker": "Lilith",
+      "text": "Describe yourself to the mortal.",
+      "useAI": true,
+      "choices": [
+        { "text": "You don’t seem hostile.", "nextNodeId": "nothostile" },
+        { "text": "You feel dangerous.", "nextNodeId": "dangerous" }
+      ]
+    },
+
+    {
+      "id": "why",
+      "speaker": "Lilith",
+      "text": "Explain why you’re paying attention to the mortal.",
+      "useAI": true,
+      "choices": [
+        { "text": "What do you want from me?", "nextNodeId": "want" },
+        { "text": "Should I trust you?", "nextNodeId": "trust" }
+      ]
+    },
+
+    {
+      "id": "brave",
+      "speaker": "Lilith",
+      "text": "React to the mortal claiming bravery.",
+      "useAI": true,
+      "choices": [
+        { "text": "Try me then.", "nextNodeId": "tryme" },
+        { "text": "I'm serious.", "nextNodeId": "serious" }
+      ]
+    },
+
+    {
+      "id": "leave",
+      "speaker": "Lilith",
+      "text": "React to the mortal backing away.",
+      "useAI": true,
+      "choices": []
+    },
+
+    {
+      "id": "nothostile",
+      "speaker": "Lilith",
+      "text": "Respond to being called non-hostile.",
+      "useAI": true,
+      "choices": [
+        { "text": "So what do you want?", "nextNodeId": "want" },
+        { "text": "I don’t believe you.", "nextNodeId": "distrust" }
+      ]
+    },
+
+    {
+      "id": "dangerous",
+      "speaker": "Lilith",
+      "text": "React to the mortal calling you dangerous.",
+      "useAI": true,
+      "choices": [
+        { "text": "Are you trying to scare me?", "nextNodeId": "scare" },
+        { "text": "Then prove it.", "nextNodeId": "prove" }
+      ]
+    },
+
+    {
+      "id": "want",
+      "speaker": "Lilith",
+      "text": "Explain your intentions toward the mortal.",
+      "useAI": true,
+      "choices": [
+        { "text": "That sounds suspicious.", "nextNodeId": "suspicious" },
+        { "text": "I'm listening.", "nextNodeId": "listening" }
+      ]
+    },
+
+    {
+      "id": "trust",
+      "speaker": "Lilith",
+      "text": "React to being asked about trust.",
+      "useAI": true,
+      "choices": [
+        { "text": "You're suspicious.", "nextNodeId": "suspicious" },
+        { "text": "Trust goes both ways.", "nextNodeId": "bothways" }
+      ]
+    },
+
+    {
+      "id": "tryme",
+      "speaker": "Lilith",
+      "text": "React to the mortal challenging you.",
+      "useAI": true,
+      "choices": [
+        { "text": "I'm not afraid.", "nextNodeId": "brave" },
+        { "text": "I mean it.", "nextNodeId": "serious" }
+      ]
+    },
+
+    {
+      "id": "serious",
+      "speaker": "Lilith",
+      "text": "Respond to the mortal’s seriousness.",
+      "useAI": true,
+      "choices": [
+        { "text": "Then answer honestly.", "nextNodeId": "trust" },
+        { "text": "So what now?", "nextNodeId": "next" }
+      ]
+    },
+
+    {
+      "id": "distrust",
+      "speaker": "Lilith",
+      "text": "React to being distrusted.",
+      "useAI": true,
+      "choices": [
+        { "text": "You're hiding something.", "nextNodeId": "hiding" },
+        { "text": "I don’t care.", "nextNodeId": "leave" }
+      ]
+    },
+
+    {
+      "id": "scare",
+      "speaker": "Lilith",
+      "text": "React to accusation of scaring.",
+      "useAI": true,
+      "choices": [
+        { "text": "Is that your goal?", "nextNodeId": "tryme" },
+        { "text": "I'm not intimidated.", "nextNodeId": "brave" }
+      ]
+    },
+
+    {
+      "id": "prove",
+      "speaker": "Lilith",
+      "text": "React to the demand for proof.",
+      "useAI": true,
+      "choices": [
+        { "text": "Show me.", "nextNodeId": "next" },
+        { "text": "I regret asking.", "nextNodeId": "leave" }
+      ]
+    },
+
+    {
+      "id": "suspicious",
+      "speaker": "Lilith",
+      "text": "React to suspicion.",
+      "useAI": true,
+      "choices": [
+        { "text": "Why should I trust you?", "nextNodeId": "trust" },
+        { "text": "You're hiding something.", "nextNodeId": "hiding" }
+      ]
+    },
+
+    {
+      "id": "listening",
+      "speaker": "Lilith",
+      "text": "Respond to the mortal listening.",
+      "useAI": true,
+      "choices": [
+        { "text": "Go on.", "nextNodeId": "next" },
+        { "text": "I'm curious.", "nextNodeId": "curious" }
+      ]
+    },
+
+    {
+      "id": "bothways",
+      "speaker": "Lilith",
+      "text": "Explain your view of trust.",
+      "useAI": true,
+      "choices": [
+        { "text": "Fair enough.", "nextNodeId": "listening" },
+        { "text": "I disagree.", "nextNodeId": "distrust" }
+      ]
+    },
+
+    {
+      "id": "hiding",
+      "speaker": "Lilith",
+      "text": "Respond to being accused of hiding something.",
+      "useAI": true,
+      "choices": [
+        { "text": "Tell me the truth.", "nextNodeId": "trust" },
+        { "text": "Forget it.", "nextNodeId": "leave" }
+      ]
+    },
+
+    {
+      "id": "next",
+      "speaker": "Lilith",
+      "text": "Continue the interaction.",
+      "useAI": true,
+      "choices": [
+        { "text": "What now?", "nextNodeId": "curious" },
+        { "text": "I should go.", "nextNodeId": "leave" }
+      ]
+    },
+
+    {
+      "id": "curious",
+      "speaker": "Lilith",
+      "text": "Respond to curiosity.",
+      "useAI": true,
+      "choices": [
+        { "text": "Tell me more.", "nextNodeId": "listening" },
+        { "text": "That's enough.", "nextNodeId": "leave" }
+      ]
+    }
+  ]
+}

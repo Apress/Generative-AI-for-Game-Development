@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Bartender",
+      "text": "Evening, traveler. What brings you to Emberlight Tavern?",
+      "useAI": false,
+      "choices": [
+        { "text": "I'm looking for someone.", "nextNodeId": "askForSomeone" },
+        { "text": "Just passing through.", "nextNodeId": "casual" }
+      ]
+    },
+
+    {
+      "id": "askForSomeone",
+      "speaker": "Bartender",
+      "text": "Someone(worried), eh? Depends who's asking.",
+      "useAI": false,
+      "choices": [
+        { "text": "It's important. I think they're in danger.", "nextNodeId": "generateConcerned" },
+        { "text": "None of your business. Just point me to the cellar.", "nextNodeId": "generateHostile" }
+      ]
+    },
+
+    {
+      "id": "generateConcerned",
+      "speaker": "Bartender",
+      "text": "The player is worried about someone in danger. Respond with hesitant concern and partial information.",
+      "useAI": true,
+      "choices": [
+        { "text": "What aren't you telling me?", "nextNodeId": "generateSuspicious" },
+        { "text": "Thanks. I’ll be careful.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateHostile",
+      "speaker": "Bartender",
+      "text": "The player is being aggressive and rude. Respond with caution and defensiveness.",
+      "useAI": true,
+      "choices": [
+        { "text": "Sorry. I didn’t mean to snap.", "nextNodeId": "generateApology" },
+        { "text": "Forget it. I’ll find them myself.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateSuspicious",
+      "speaker": "Bartender",
+      "text": "The player is pressing you for more info. Respond as if hiding something.",
+      "useAI": true,
+      "choices": [
+        { "text": "I’ll check the cellar myself.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "generateApology",
+      "speaker": "Bartender",
+      "text": "The player apologized. Respond with guarded forgiveness and a hint about danger.",
+      "useAI": true,
+      "choices": [
+        { "text": "Thanks. Can you show me where?", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "casual",
+      "speaker": "Bartender",
+      "text": "Well, drinks are strong and rooms are cheap. Just don’t ask about the cellar.",
+      "useAI": false,
+      "choices": [
+        { "text": "Why not the cellar?", "nextNodeId": "generateMysterious" }
+      ]
+    },
+
+    {
+      "id": "generateMysterious",
+      "speaker": "Bartender",
+      "text": "The player asks about the cellar. Respond with mystery and reluctance.",
+      "useAI": true,
+      "choices": [
+        { "text": "Now I really want to see it.", "nextNodeId": "end" }
+      ]
+    },
+
+    {
+      "id": "end",
+      "speaker": "Bartender",
+      "text": "Safe travels, stranger.",
+      "useAI": false,
+      "choices": []
+    }
+  ]
+}
